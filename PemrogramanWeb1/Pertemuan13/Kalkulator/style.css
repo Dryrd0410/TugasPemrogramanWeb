@@ -1,0 +1,74 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+}
+
+.calculator {
+  background-color: #22252d;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+  width: 300px;
+}
+
+#display {
+  width: 100%;
+  height: 70px;
+  background-color: #2a2d36;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 2rem;
+  text-align: right;
+  padding: 10px;
+  box-sizing: border-box;
+  margin-bottom: 20px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+button {
+  padding: 20px;
+  font-size: 1.25rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: #292d36;
+  color: #ffffff;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Warna khusus operator dan hapus */
+button.operator {
+  color: #ff5b5b;
+}
+
+button.clear {
+  color: #26e6bb;
+}
+
+button.equal {
+  background-color: #ff5b5b;
+  color: white;
+  grid-column: span 2; /* Membuat tombol "=" jadi lebih lebar */
+}
+
+button.equal:hover {
+  background-color: #e04e4e;
+}

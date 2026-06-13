@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cek Kelulusan Nilai</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="box">
+      <h2>Cek Kelulusan</h2>
+      <p>Masukkan nilai kamu (0 - 100):</p>
+
+      <input
+        type="number"
+        id="inputNilai"
+        placeholder="Contoh: 75"
+        min="0"
+        max="100"
+      />
+      <button onclick="cekHasil()">Cek Hasil</button>
+
+      <div id="hasil" class="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
